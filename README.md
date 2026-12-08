@@ -4,11 +4,11 @@ Public manual-install package for the GoPact browser extension.
 
 ## Download
 
-Download `gopact-extension-v0.1.0.zip` from this repository or the matching GitHub Release.
+Download `gopact-extension-v0.1.1.zip` from this repository or the matching GitHub Release.
 
 SHA-256:
 
-`BB0C5F5C88FAAD1849E8BB3F3B7F7C50992AB01C04A2FFF6508E89915689CEBB`
+`72254DB53649C37D6067E6D611489B5317F4DB0AF04225FF6353973A922915CF`
 
 ## Install in Chrome
 
@@ -18,7 +18,7 @@ SHA-256:
 4. Select **Load unpacked**.
 5. Choose the extracted folder containing `manifest.json`.
 
-Pairing and synchronization require an available GoPact account at `https://gopact.app`.
+Pairing and synchronization use the live GoPact application at `https://gopact.vercel.app`.
 
 ## Permissions
 
@@ -26,7 +26,7 @@ Pairing and synchronization require an available GoPact account at `https://gopa
 - `alarms`: schedules background synchronization.
 - `idle`: avoids counting activity while the device is idle.
 - `tabs`: observes the active tab for opted-in domain tracking.
-- `https://gopact.app/*`: pairs the extension and synchronizes with GoPact.
+- `https://gopact.vercel.app/*`: pairs the extension and synchronizes with GoPact.
 
 Tracking is controlled from the extension settings. Review the permissions and source package contents before installation.
 
